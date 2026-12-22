@@ -315,7 +315,7 @@ scipy==1.17.1
     # via
     #   scikit-learn
     #   sentence-transformers
-sentence-transformers==5.4.0
+sentence-transformers==5.6.0
     # via gerenciador-de-despesa (pyproject.toml)
 setuptools==83.0.0
     # via torch
