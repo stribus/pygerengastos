@@ -233,7 +233,7 @@ protobuf==6.33.6
     #   onnxruntime
     #   opentelemetry-proto
     #   streamlit
-pyarrow==23.0.1
+pyarrow==26.0.1
     # via streamlit
 pybase64==1.4.3
     # via chromadb
